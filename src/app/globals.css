@@ -1,26 +1,115 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+
+    --color-primary: var(--primary);
+    --color-primary-foreground: var(--primary-foreground);
+
+    --color-secondary: var(--secondary);
+    --color-secondary-foreground: var(--secondary-foreground);
+
+    --color-accent: var(--accent);
+    --color-accent-foreground: var(--accent-foreground);
+
+    --color-destructive: var(--destructive);
+    --color-destructive-foreground: var(--destructive-foreground);
+
+    --color-muted: var(--muted);
+    --color-muted-foreground: var(--muted-foreground);
+
+    --color-card: var(--card);
+    --color-card-foreground: var(--card-foreground);
+
+    --color-border: var(--border);
+    --color-input: var(--input);
+    --color-ring: var(--ring);
+
+    --radius-xl: calc(var(--radius) + 4px);
+    --radius-lg: var(--radius);
+    --radius-md: calc(var(--radius) - 2px);
+    --radius-sm: calc(var(--radius) - 4px);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+@layer base {
+    :root {
+        /* Warm Sand / Beige Background */
+        --background: 40 20% 97%;
+        --foreground: 160 40% 10%;
+        /* Deep Green-Black */
+
+        /* White Cards with subtle warmth */
+        --card: 0 0% 100%;
+        --card-foreground: 160 40% 15%;
+
+        --popover: 0 0% 100%;
+        --popover-foreground: 160 40% 15%;
+
+        /* Vibrant Leaf Green */
+        --primary: 150 60% 35%;
+        --primary-foreground: 0 0% 100%;
+
+        /* Soft Earthy Secondary */
+        --secondary: 35 30% 90%;
+        --secondary-foreground: 30 40% 20%;
+
+        /* Muted Green-Gray */
+        --muted: 150 10% 94%;
+        --muted-foreground: 160 10% 45%;
+
+        /* Golden Harvest Accent */
+        --accent: 40 90% 55%;
+        --accent-foreground: 0 0% 100%;
+
+        --destructive: 0 84% 60%;
+        --destructive-foreground: 0 0% 98%;
+
+        --border: 160 10% 90%;
+        --input: 160 10% 90%;
+        --ring: 150 60% 35%;
+
+        --radius: 1rem;
+        /* Rounded-2xl look */
+    }
+
+    .dark {
+        --background: 160 40% 5%;
+        --foreground: 40 20% 97%;
+
+        --card: 160 40% 8%;
+        --card-foreground: 40 20% 97%;
+
+        --popover: 160 40% 8%;
+        --popover-foreground: 40 20% 97%;
+
+        --primary: 150 50% 45%;
+        --primary-foreground: 0 0% 100%;
+
+        --secondary: 160 30% 15%;
+        --secondary-foreground: 40 20% 97%;
+
+        --muted: 160 30% 15%;
+        --muted-foreground: 160 10% 65%;
+
+        --accent: 40 90% 55%;
+        --accent-foreground: 0 0% 100%;
+
+        --destructive: 0 62% 30%;
+        --destructive-foreground: 0 0% 98%;
+
+        --border: 160 30% 15%;
+        --input: 160 30% 15%;
+        --ring: 150 50% 45%;
+    }
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+@layer base {
+    * {
+        @apply border-border;
+    }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+    body {
+        @apply bg-background text-foreground;
+    }
 }

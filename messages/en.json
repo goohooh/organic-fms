@@ -1,0 +1,46 @@
+{
+    "Navigation": {
+        "dashboard": "Dashboard",
+        "farmInput": "Farm Input",
+        "schedule": "Schedule",
+        "finance": "Finance",
+        "knowledge": "Knowledge",
+        "settings": "Settings"
+    },
+    "Dashboard": {
+        "greeting": "Good Morning, Farmer",
+        "statusMessage": "Your soil moisture levels are optimal today. You have 3 tasks pending for the North Field.",
+        "logData": "Log Data",
+        "viewSchedule": "View Schedule",
+        "weather": "Weather",
+        "soilMoisture": "Soil Moisture",
+        "activeCrops": "Active Crops",
+        "alerts": "Alerts",
+        "recentActivity": "Recent Activity",
+        "quickTips": "Quick Tips"
+    },
+    "FarmInput": {
+        "title": "Farm Input",
+        "description": "Record environmental data and track crop growth progress.",
+        "tabs": {
+            "environment": "Environment",
+            "growth": "Crop Growth"
+        }
+    },
+    "Schedule": {
+        "title": "Schedule & Planning",
+        "description": "Manage your crop cycles and daily farm tasks."
+    },
+    "Finance": {
+        "title": "Finance & Reporting",
+        "description": "Track production costs and analyze farm profitability.",
+        "totalExpenses": "Total Expenses",
+        "netProfit": "Net Profit (Est.)",
+        "recentExpenses": "Recent Expenses"
+    },
+    "Knowledge": {
+        "title": "Knowledge Base",
+        "description": "Access regenerative farming guidelines and technical resources.",
+        "searchPlaceholder": "Search for guides, pests, or crops..."
+    }
+}

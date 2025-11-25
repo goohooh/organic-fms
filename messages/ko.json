@@ -1,0 +1,46 @@
+{
+    "Navigation": {
+        "dashboard": "대시보드",
+        "farmInput": "농장 입력",
+        "schedule": "일정",
+        "finance": "재무",
+        "knowledge": "지식",
+        "settings": "설정"
+    },
+    "Dashboard": {
+        "greeting": "좋은 아침입니다, 농부님",
+        "statusMessage": "오늘 토양 수분 수준이 최적입니다. 북쪽 밭에 3개의 작업이 대기 중입니다.",
+        "logData": "데이터 기록",
+        "viewSchedule": "일정 보기",
+        "weather": "날씨",
+        "soilMoisture": "토양 수분",
+        "activeCrops": "재배 중 작물",
+        "alerts": "알림",
+        "recentActivity": "최근 활동",
+        "quickTips": "빠른 팁"
+    },
+    "FarmInput": {
+        "title": "농장 입력",
+        "description": "환경 데이터를 기록하고 작물 성장 진행 상황을 추적하세요.",
+        "tabs": {
+            "environment": "환경",
+            "growth": "작물 성장"
+        }
+    },
+    "Schedule": {
+        "title": "일정 및 계획",
+        "description": "작물 주기와 일일 농장 작업을 관리하세요."
+    },
+    "Finance": {
+        "title": "재무 및 보고",
+        "description": "생산 비용을 추적하고 농장 수익성을 분석하세요.",
+        "totalExpenses": "총 비용",
+        "netProfit": "순이익 (예상)",
+        "recentExpenses": "최근 비용"
+    },
+    "Knowledge": {
+        "title": "지식 베이스",
+        "description": "재생 농업 가이드라인 및 기술 자료에 액세스하세요.",
+        "searchPlaceholder": "가이드, 해충 또는 작물 검색..."
+    }
+}
